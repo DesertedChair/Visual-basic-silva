@@ -1,0 +1,12 @@
+{
+  "version": "0.2.5",
+  "configurations": [
+    {
+      "name": "Run VB Project",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/bin/Debug/net8.0/Silva.dll",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\bin\Debug\net10.0\MyProject.exe
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\bin\Debug\net10.0\MyProject.deps.json
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\bin\Debug\net10.0\MyProject.runtimeconfig.json
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\bin\Debug\net10.0\MyProject.dll
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\bin\Debug\net10.0\MyProject.pdb
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\MyProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\MyProject.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\MyProject.AssemblyInfo.vb
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\MyProject.vbproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\MyProject.dll
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\refint\MyProject.dll
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\MyProject.pdb
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\MyProject.genruntimeconfig.cache
+C:\Users\admin\Desktop\New folder\Silva\Silva\MyProject\obj\Debug\net10.0\ref\MyProject.dll
